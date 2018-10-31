@@ -1,3 +1,4 @@
 # Windows Python
 ### Running python on Windows
-* Go to the start menu. Select Run... then type ‘cmd’ into the box that appears.
+1. Go to the start menu. Select ‘Run...’ then type ‘cmd’ into the box that appears. 
+2. Locate the folder by
