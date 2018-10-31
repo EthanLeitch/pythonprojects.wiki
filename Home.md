@@ -1,4 +1,4 @@
 # Python Projects
-### | [GitHub](https://github.com/EthanLeitch) 🖥 | Website 🌎 ethanleitch.github.io |
+### | [GitHub](https://github.com/EthanLeitch) 🖥 | [Website](https://ethanleitch.github.io) 🌎 |
 <br>
 Welcome to the pythonprojects wiki!
